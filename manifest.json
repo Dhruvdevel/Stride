@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Stride • LeetCode sync","version":"1.0","background":{"service_worker":"worker.js"},"host_permissions":["https://leetcode.com/*"],"content_scripts":[{"matches":["https://dhruvdevel.github.io/stride/*"],"js":["bridge.js"]},{"matches":["https://leetcode.com/*"],"js":["read.js"]}]}
